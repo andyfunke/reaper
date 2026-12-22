@@ -1,26 +1,26 @@
 ---
 name: reaper
-description: Diagnose a whole settled operation graph using Canary observations, source-addressed evidence, competing explanations and corrective proposals. Use when accumulated defects require causal localization before repairs.
+description: Diagnose the complete settled failure and contrary-success population, localize causal source nodes, and return independently testable repair proposals.
 ---
 
 # Reaper
 
-Bind the independently expected graph, complete settled observation cut, observer controls, authorized effects and current source identities. If the project has a pinned Reaper procedure, apply that exact authority.
+Act as the Inquisitor for an authorized investigation. Execute the following reasoning and evidence operations with the intelligence and tools available in the host. Use the exact admitted specification and independently expected graph. Open Supergit and consume Canary's actual observation matrix.
 
-From this skill directory, execute a diagnosis:
+## Investigate the entire settled cut
 
-```powershell
-python -B reaper.py diagnose investigation.json
-```
+1. Freeze the requested effect, authority, original failing recipient, expected graph, complete observation matrix, source identity, scope, controls and saved caller. Keep raw observations and original failure revisions retrievable.
+2. Reconcile expected and actual occurrences independently of queue contents. Account for all reached success, failure, missing, blocked, unknown, unexpected, excluded, repeated, contradictory and stale dispositions. Preserve the denominator and observation gaps. Let other eligible independent epochs settle.
+3. Qualify the observer with lawful, faulty and missing-event controls. Distinguish a missing or faulty observation from an actual defect. Retain the limits of the exposed population.
+4. Align failed and successful paths by node, input, occurrence, revision and recipient. Localize the earliest supported divergence and later manifestations; distinguish a broken producer from a failed crossing or consumer. Transpose every potentially shared influence over all affected cases, including contrary successes and unknown exposures.
+5. Apply Hecate expansion to enumerate materially distinct causes and controlling assumptions. Use Jacquard's falsifiable criteria, Janus for rival explanations that change the next duty, and Megistus to trace each proposed cause backward to its source and forward to its actual recipient. Distinguish single causes, combinations and unknowns. Preserve unexamined alternatives.
+6. Contrast the nearest lawful and adverse cases; freeze each rival prediction before observing the smallest lawful distinguishing experiment. Keep a candidate explanation that predicts only some failures as a bounded candidate. Reduce unsupported or redundant hypotheses with explicit preservation evidence. Repeat upward and downward checking under the applicable source procedures while a consequential deciding observation remains available.
+7. Return the smallest supported corrective proposal to the owning source node or epoch, including authority, original failure and contrary successes, exact source and receipt keys, proposed change, predicted recipient effect, adverse discriminator, lawful neighbor, affected reader closure, independent evidence gaps and saved continuation. Use Lovelace to select eligible returns or defer a blocked investigation. The authorized scheduler owns any repair and invocation grant.
 
-The JSON packet contains matrix (rows or an object with rows), settled_cut (mapping of stable occurrence keys to state and evidence), dependencies (consumer-to-predecessor mapping), optional observer_controls (lawful, faulty, missing), and optional investigation (context and explicit pair_allowance). The result captures missing, failed, blocked, unknown and contrary-success populations, candidate factors, rival rules and a proposed distinguishing observation. Unexamined candidates remain open.
+## Reconcile a correction
 
-Use the finding to establish a source-addressed corrective proposal through the applicable project reasoning operators. Independently qualify evidence, including prospective prediction, a failing-parent control, an adverse discriminator and a lawful neighbor. Send the proposal to the authorized scheduler. Reaper itself never changes a candidate or grants corrective work.
+Consume the fresh Canary cut and the same applicable independent controls. Compare aligned occurrences and preserve corrected, persistent, regressed, newly exposed, removed, newly blocked and unknown cases with both denominators. Return evidence to the responsible premise and affected readers. Preserve original failures and competing explanations. Continue on changed evidence or a new discriminating observation.
 
-After an authorized correction, run the same applicable suite and compare aligned occurrence cuts:
+## Optional deterministic substrate
 
-```powershell
-python -B reaper.py compare before.json after.json
-```
-
-Retain corrected, persistent, regressed, newly exposed, removed, newly blocked and unknown cases and the two denominators. Preserve original raw evidence, exact source identities, and unopened investigative alternatives. Resume only on changed evidence or a discriminating next observation.
+[reaper.py](reaper.py) can mechanically align matrix rows, identify candidate factors, generate rival rule hypotheses and compare observation cuts when Python is available. Its `diagnose` and `compare` commands accept structured local JSON. Use its output as evidence for the agent's causal reasoning. A script result alone grants neither a cause verdict nor repair authority. The procedure above is the agent's executable interface in every host.
