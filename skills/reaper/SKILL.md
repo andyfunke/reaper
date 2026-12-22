@@ -24,3 +24,6 @@ Consume the fresh Canary cut and the same applicable independent controls. Compa
 ## Optional deterministic substrate
 
 [reaper.py](reaper.py) can mechanically align matrix rows, identify candidate factors, generate rival rule hypotheses and compare observation cuts when Python is available. Its `diagnose` and `compare` commands accept structured local JSON. Use its output as evidence for the agent's causal reasoning. A script result alone grants neither a cause verdict nor repair authority. The procedure above is the agent's executable interface in every host.
+
+## CC-01.1 · Convergence recovery
+Return supported findings and unresolved alternatives to Horus for the saved crossing with caller, attempt, evidence and program. Preserve the open investigation and do not authorize repair by inference.
